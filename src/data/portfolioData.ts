@@ -92,7 +92,7 @@ export const portfolioData = {
     email: "bhavya9133sri@gmail.com",
     location: "India",
     linkedin: "https://linkedin.com/in/bhavya-sri-7b5646291",
-    github: "https://github.com/bab1904/bhavya-sri-portfolio",
+    github: "https://github.com/BHAVYA6603",
     languages: [
       { name: "Telugu", proficiency: "Fluent" },
       { name: "English", proficiency: "Fluent" },
@@ -397,8 +397,8 @@ export const portfolioData = {
         { label: "LUT Utilization", value: "<12%" },
       ],
       featured: true,
-      githubUrl: "https://github.com/bab1904/bhavya-sri-portfolio",
-      liveUrl: "https://github.com/bab1904/bhavya-sri-portfolio",
+      githubUrl: "https://github.com/BHAVYA6603/read2hear-fpga",
+      liveUrl: "https://github.com/BHAVYA6603/read2hear-fpga",
     },
     {
       id: "secure-voting-machine",
@@ -436,8 +436,8 @@ export const portfolioData = {
         { label: "Clock Frequency", value: "100 MHz" },
       ],
       featured: true,
-      githubUrl: "https://github.com/bab1904/bhavya-sri-portfolio",
-      liveUrl: "https://github.com/bab1904/bhavya-sri-portfolio",
+      githubUrl: "https://github.com/BHAVYA6603/fpga-secure-evm",
+      liveUrl: "https://github.com/BHAVYA6603/fpga-secure-evm",
     },
     {
       id: "echolume",
@@ -474,8 +474,6 @@ export const portfolioData = {
         { label: "Refresh Rate", value: "60 FPS" },
       ],
       featured: true,
-      githubUrl: "https://github.com/bab1904/bhavya-sri-portfolio",
-      liveUrl: "https://github.com/bab1904/bhavya-sri-portfolio",
     },
     {
       id: "solar-chill-nano",
@@ -512,8 +510,8 @@ export const portfolioData = {
         { label: "Holding Time", value: "72+ Hours" },
       ],
       featured: true,
-      githubUrl: "https://github.com/bab1904/bhavya-sri-portfolio",
-      liveUrl: "https://github.com/bab1904/bhavya-sri-portfolio",
+      githubUrl: "https://github.com/BHAVYA6603/solar-chill-nano",
+      liveUrl: "https://github.com/BHAVYA6603/solar-chill-nano",
     },
     {
       id: "anti-theft-system",
@@ -549,8 +547,8 @@ export const portfolioData = {
         { label: "Lockout Reliability", value: "100%" },
       ],
       featured: false,
-      githubUrl: "https://github.com/bab1904/bhavya-sri-portfolio",
-      liveUrl: "https://github.com/bab1904/bhavya-sri-portfolio",
+      githubUrl: "https://github.com/BHAVYA6603/vehicle-watcher",
+      liveUrl: "https://github.com/BHAVYA6603/vehicle-watcher",
     },
   ] as Project[],
 

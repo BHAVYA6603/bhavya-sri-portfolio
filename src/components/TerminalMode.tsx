@@ -294,7 +294,7 @@ export default function TerminalMode({
   "email": "bhavya9133sri@gmail.com",
   "role": "VLSI Physical Design (PD) Engineer",
   "linkedin": "https://linkedin.com/in/bhavya-sri-7b5646291",
-  "github": "https://github.com/bab1904/bhavya-sri-portfolio",
+  "github": "https://github.com/BHAVYA6603",
   "languages": ["Telugu (Fluent)", "English (Fluent)", "Hindi (Intermediate)", "German (Beginner)"]
 }`}
               </pre>

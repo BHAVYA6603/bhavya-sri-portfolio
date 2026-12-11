@@ -293,7 +293,7 @@ What would you like to know?`,
 
 * 📧 **Email**: [bhavya9133sri@gmail.com](mailto:bhavya9133sri@gmail.com)
 * 💼 **LinkedIn**: [linkedin.com/in/bhavya-sri-7b5646291](https://linkedin.com/in/bhavya-sri-7b5646291)
-* 🐙 **GitHub**: [github.com/bab1904/bhavya-sri-portfolio](https://github.com/bab1904/bhavya-sri-portfolio)
+* 🐙 **GitHub**: [github.com/BHAVYA6603](https://github.com/BHAVYA6603)
 * 📍 **Location**: India (Open to on-site, hybrid, and global relocation opportunities).
 
 Feel free to send a message through the contact form at the bottom of this page!`,
